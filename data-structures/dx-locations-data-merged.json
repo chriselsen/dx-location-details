@@ -3996,7 +3996,6 @@
     "latitude": "53.468674",
     "longitude": "-2.310421",
     "port_speeds": [
-      "1G",
       "10G",
       "100G"
     ],
@@ -5342,13 +5341,11 @@
     "longitude": "-87.631453",
     "port_speeds": [
       "10G",
-      "100G",
-      "400G"
+      "100G"
     ],
     "macsec_capable": [
       "10G",
-      "100G",
-      "400G"
+      "100G"
     ],
     "providers": [
       "AT&T",
