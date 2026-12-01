@@ -299,6 +299,7 @@
       "Cirion",
       "EdgeUno",
       "LINKEAR SRL",
+      "Personal Argentina",
       "Servicios y Telecomunicaciones S.A",
       "Telxius",
       "Vtal Rede Neutra"
@@ -864,6 +865,7 @@
     "carriers": [
       "AXENT",
       "Arelion",
+      "EDGOO NETWORKS",
       "EXA Infrastructure",
       "Orange Wholesale International - EVPL",
       "RETN",
@@ -1043,6 +1045,7 @@
       "Aristo Networks",
       "Asimo Networks BV",
       "Core-Backbone",
+      "EDGOO NETWORKS",
       "EXA Infrastructure",
       "Eranium Fabric",
       "Eurofiber",
@@ -1235,6 +1238,7 @@
     },
     "carriers": [
       "Arelion",
+      "EDGOO NETWORKS",
       "EXA Infrastructure",
       "Eletronet",
       "EllaLink",
@@ -1337,6 +1341,7 @@
       "NetIX",
       "Netrouting",
       "Orange Wholesale International - EVPL",
+      "Personal Argentina",
       "SG.GS",
       "Vtal Rede Neutra",
       "ZET.NET Backbone"
@@ -1639,6 +1644,7 @@
   "EQSY5": {
     "carriers": [
       "5GN",
+      "EDGOO NETWORKS",
       "Falcore Australia Pty Ltd",
       "Global Secure Layer",
       "Vocus"
@@ -1874,6 +1880,7 @@
       "Cinia Oy",
       "Core-Backbone",
       "EXA Infrastructure",
+      "Eranium Fabric",
       "Global Network Management",
       "Globalways",
       "Inter.link",
@@ -1937,9 +1944,9 @@
       "lon": "13.36945"
     },
     "country": "DE",
-    "facility_name": "CarrierColo Berlin Luetzow (I/P/B/ site B)",
+    "facility_name": "Connaxion BER01 (L\u00fctzow)",
     "org_id": 797,
-    "org_name": "IPB Internet Provider in Berlin GmbH",
+    "org_name": "Connaxion",
     "peeringdb_id": "445"
   },
   "IPBTF": {
@@ -1963,9 +1970,9 @@
       "lon": "13.36945"
     },
     "country": "DE",
-    "facility_name": "CarrierColo Berlin Luetzow (I/P/B/ site B)",
+    "facility_name": "Connaxion BER01 (L\u00fctzow)",
     "org_id": 797,
-    "org_name": "IPB Internet Provider in Berlin GmbH",
+    "org_name": "Connaxion",
     "peeringdb_id": "445"
   },
   "IPHH3": {
@@ -2128,6 +2135,7 @@
       "ARTERIA",
       "AXENT",
       "Arelion",
+      "EDGOO NETWORKS",
       "Eurofiber France",
       "Free Pro",
       "Global Secure Layer",
@@ -2682,7 +2690,8 @@
   },
   "RCL1": {
     "carriers": [
-      "Orange Wholesale International - EVPL"
+      "Orange Wholesale International - EVPL",
+      "TransmissionCo"
     ],
     "city": "Ikeja",
     "coordinates": {
@@ -2880,6 +2889,7 @@
   "TCSH": {
     "carriers": [
       "Arelion",
+      "EDGOO NETWORKS",
       "NL-ix",
       "RETN",
       "Rocket Fibre",
@@ -2899,7 +2909,8 @@
   "TECT1": {
     "carriers": [
       "DFA South Africa",
-      "Orange Wholesale International - EVPL"
+      "Orange Wholesale International - EVPL",
+      "TransmissionCo"
     ],
     "city": "Cape Town",
     "coordinates": {
@@ -3084,6 +3095,7 @@
       "BR.Digital",
       "Brasil TecPar",
       "Cirion",
+      "EDGOO NETWORKS",
       "EdgeUno",
       "EllaLink",
       "Huge Networks",

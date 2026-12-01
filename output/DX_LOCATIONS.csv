@@ -61,7 +61,7 @@ IPI50,aws-cn,"Industrial Park IDC, Zhongwei, CN",,Industrial Park IDC,CN,cn-nort
 SHP54,aws-cn,"Shapotou IDC, Zhongwei, CN",,Shapotou IDC,CN,cn-northwest-1,cn-northwest-1,"1G, 10G",,,37.63670,105.34678
 CDSR1,aws,"C21, Milan, IT",CDLAN SpA,CDLAN srl Via Caldera 21,IT,eu-central-1,eu-central-1,"1G, 10G, 100G","10G, 100G",3519,45.476394,9.103571
 CEC50,aws,"CE Colo Prague, Prague, CZ",CE Colo Czech s.r.o.,CE Colo,CZ,eu-central-1,eu-central-1,"1G, 10G",,214,50.060164,14.482978
-IPB50,aws,"CarrierColo Berlin Luetzow (I/P/B/ site B), Berlin, DE",IPB Internet Provider in Berlin GmbH,IPB GmbH,DE,eu-central-1,eu-central-1,"1G, 10G",10G,445,52.50192,13.36945
+IPB50,aws,"Connaxion BER01 (Lützow), Berlin, DE",Connaxion,IPB GmbH,DE,eu-central-1,eu-central-1,"1G, 10G",10G,445,52.50192,13.36945
 ITXA7,aws,"Digital Realty AMS3/5/7/8/10 - Amsterdam, Amsterdam, NL",Digital Realty,Digital Realty AMS7,NL,eu-central-1,eu-central-1,"1G, 10G",10G,64,52.28415,4.770855
 ITXA1,aws,"Digital Realty ATH1/2/3 - Athens, Koropi, GR",Digital Realty,Digital Realty ATH3,GR,eu-central-1,eu-central-1,"10G, 100G","10G, 100G",1949,37.871339,23.870251
 ITXC2,aws,"Digital Realty Copenhagen CPH1-3, Copenhagen, DK",Digital Realty,Digital Realty CPH2,DK,eu-central-1,eu-central-1,"1G, 10G",10G,148,55.728092,12.377482
@@ -89,7 +89,7 @@ EQBA1,aws,"Equinix BA1 - Barcelona, Barcelona, ES","Equinix, Inc.",Equinix BA1,E
 ITXD2,aws,"Digital Realty Dublin DUB1-2, Dublin, IE",Digital Realty,Digital Realty DUB2,IE,eu-west-1,eu-west-1,"1G, 10G, 100G","10G, 100G",177,53.334251,-6.365538
 TCSH,aws,"Digital Realty London LHR20, London, GB",Digital Realty,Digital Realty LHR20,GB,eu-west-1,eu-west-1,"1G, 10G",10G,40,51.499819,-0.010775
 ITXM1,aws,"Digital Realty Marseille MRS1/2/3/4, Marseille, FR",Digital Realty,Digital Realty MRS1,FR,eu-west-1,eu-west-1,"1G, 10G",,226,43.310818,5.373865
-EIRCL,aws,"Eircom Dublin (Clonshaugh), Dublin, IE",eircom Ltd,Eircom Clonshaugh,IE,eu-west-1,eu-west-1,"1G, 10G",10G,2343,53.400983,-6.218081
+EIRCL,aws,"Eircom Dublin (Clonshaugh), Dublin, IE",eircom Ltd,Eircom Clonshaugh,IE,eu-west-1,eu-west-1,"1G, 10G, 100G",10G,2343,53.400983,-6.218081
 EQDX1,aws,"Equinix DX1 - Dubai, Dubai, AE","Equinix, Inc.",Equinix DX1,AE,eu-west-1,eu-west-1,"1G, 10G",10G,1355,25.02618,55.18695
 EQLD5,aws,"Equinix LD5 - London, Slough, GB","Equinix, Inc.",Equinix LD5,GB,eu-west-1,eu-west-1,"1G, 10G, 100G","10G, 100G",832,51.522463,-0.62905
 EQLS1,aws,"Equinix LS1 - Lisbon, Lisbon, PT","Equinix, Inc.",Equinix LS1,PT,eu-west-1,eu-west-1,"10G, 100G","10G, 100G",126,38.787919,-9.123454

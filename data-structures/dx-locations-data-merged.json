@@ -65,7 +65,8 @@
       "Vobiss"
     ],
     "carriers": [
-      "Orange Wholesale International - EVPL"
+      "Orange Wholesale International - EVPL",
+      "TransmissionCo"
     ],
     "partition": "aws"
   },
@@ -98,7 +99,8 @@
     ],
     "carriers": [
       "DFA South Africa",
-      "Orange Wholesale International - EVPL"
+      "Orange Wholesale International - EVPL",
+      "TransmissionCo"
     ],
     "partition": "aws"
   },
@@ -1332,6 +1334,7 @@
     ],
     "carriers": [
       "5GN",
+      "EDGOO NETWORKS",
       "Falcore Australia Pty Ltd",
       "Global Secure Layer",
       "Vocus"
@@ -2363,6 +2366,7 @@
       "Aristo Networks",
       "Asimo Networks BV",
       "Core-Backbone",
+      "EDGOO NETWORKS",
       "EXA Infrastructure",
       "Eranium Fabric",
       "Eurofiber",
@@ -2625,6 +2629,7 @@
       "Cinia Oy",
       "Core-Backbone",
       "EXA Infrastructure",
+      "Eranium Fabric",
       "Global Network Management",
       "Globalways",
       "Inter.link",
@@ -2662,11 +2667,11 @@
     "code": "IPB50",
     "region": "eu-central-1",
     "region_opt_status": "ENABLED_BY_DEFAULT",
-    "name": "CarrierColo Berlin Luetzow (I/P/B/ site B), Berlin, DE",
+    "name": "Connaxion BER01 (L\u00fctzow), Berlin, DE",
     "aws_name": "IPB GmbH",
     "peeringdb_id": "445",
     "org_id": 797,
-    "org_name": "IPB Internet Provider in Berlin GmbH",
+    "org_name": "Connaxion",
     "country": "DE",
     "latitude": "52.50192",
     "longitude": "13.36945",
@@ -3458,6 +3463,7 @@
     "carriers": [
       "AXENT",
       "Arelion",
+      "EDGOO NETWORKS",
       "EXA Infrastructure",
       "Orange Wholesale International - EVPL",
       "RETN",
@@ -3479,7 +3485,8 @@
     "longitude": "-6.218081",
     "port_speeds": [
       "1G",
-      "10G"
+      "10G",
+      "100G"
     ],
     "macsec_capable": [
       "10G"
@@ -3684,6 +3691,7 @@
     },
     "carriers": [
       "Arelion",
+      "EDGOO NETWORKS",
       "EXA Infrastructure",
       "Eletronet",
       "EllaLink",
@@ -3812,6 +3820,7 @@
       "ARTERIA",
       "AXENT",
       "Arelion",
+      "EDGOO NETWORKS",
       "Eurofiber France",
       "Free Pro",
       "Global Secure Layer",
@@ -3940,6 +3949,7 @@
     ],
     "carriers": [
       "Arelion",
+      "EDGOO NETWORKS",
       "NL-ix",
       "RETN",
       "Rocket Fibre",
@@ -4276,6 +4286,7 @@
       "Cirion",
       "EdgeUno",
       "LINKEAR SRL",
+      "Personal Argentina",
       "Servicios y Telecomunicaciones S.A",
       "Telxius",
       "Vtal Rede Neutra"
@@ -4529,6 +4540,7 @@
       "BR.Digital",
       "Brasil TecPar",
       "Cirion",
+      "EDGOO NETWORKS",
       "EdgeUno",
       "EllaLink",
       "Huge Networks",
@@ -4939,6 +4951,7 @@
       "NetIX",
       "Netrouting",
       "Orange Wholesale International - EVPL",
+      "Personal Argentina",
       "SG.GS",
       "Vtal Rede Neutra",
       "ZET.NET Backbone"
