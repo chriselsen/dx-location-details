@@ -20,7 +20,7 @@
     </Placemark>
     <Placemark>
       <name>IPBTF</name>
-      <description>CarrierColo Berlin Luetzow (I/P/B/ site B), Berlin, DE</description>
+      <description>Connaxion BER01 (Lützow), Berlin, DE</description>
       <styleUrl>#directConnectIcon</styleUrl>
       <Point>
         <coordinates>13.36945,52.50192,0</coordinates>

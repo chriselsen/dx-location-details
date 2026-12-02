@@ -1,7 +1,7 @@
 {
   "description": "AWS Direct Connect colocation facility locations across all AWS partitions.",
   "source": "https://github.com/chriselsen/dx-location-details",
-  "last_updated": "2026-12-01T18:27:56Z",
+  "last_updated": "2026-12-02T00:15:34Z",
   "fields": {
     "code": "AWS Direct Connect location code (used in API calls)",
     "region": "AWS region code for managing Direct Connect resources at this location",
@@ -6509,11 +6509,11 @@
       "code": "IPBTF",
       "partition": "aws-eusc",
       "region": "eusc-de-east-1",
-      "name": "CarrierColo Berlin Luetzow (I/P/B/ site B), Berlin, DE",
+      "name": "Connaxion BER01 (Lützow), Berlin, DE",
       "aws_name": "IPB GmbH",
       "peeringdb_id": "445",
       "org_id": 797,
-      "org_name": "IPB Internet Provider in Berlin GmbH",
+      "org_name": "Connaxion",
       "country": "DE",
       "latitude": "52.50192",
       "longitude": "13.36945",
