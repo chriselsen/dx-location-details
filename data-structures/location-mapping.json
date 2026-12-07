@@ -789,6 +789,16 @@
     "org_name": "EdgeConneX Inc.",
     "peeringdb_id": "11734"
   },
+  "EDGCB": {
+    "city": "Columbus",
+    "coordinates": {
+      "lat": "40.10609860369153",
+      "lon": "-82.81577184279577"
+    },
+    "country": "US",
+    "facility_name": "Edged Data Center",
+    "state": "OH"
+  },
   "EIRCL": {
     "carriers": [
       "euNetworks"
