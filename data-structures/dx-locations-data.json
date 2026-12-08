@@ -4068,9 +4068,13 @@
     "longitude": "2.403",
     "port_speeds": [
       "1G",
-      "10G"
+      "10G",
+      "100G"
     ],
-    "macsec_capable": [],
+    "macsec_capable": [
+      "10G",
+      "100G"
+    ],
     "providers": [
       "Arelion",
       "BT",
@@ -5344,6 +5348,28 @@
       "Arelion",
       "FiberLight LLC"
     ]
+  },
+  {
+    "code": "EDGCB",
+    "region": "us-east-2",
+    "region_opt_status": "ENABLED_BY_DEFAULT",
+    "name": "Edged Data Center, Columbus, OH, US",
+    "aws_name": "Edged Data Center",
+    "peeringdb_id": null,
+    "org_id": null,
+    "org_name": null,
+    "country": "US",
+    "latitude": "40.10609860369153",
+    "longitude": "-82.81577184279577",
+    "port_speeds": [
+      "10G",
+      "100G"
+    ],
+    "macsec_capable": [
+      "10G",
+      "100G"
+    ],
+    "providers": []
   },
   {
     "code": "EQC50",

@@ -243,6 +243,15 @@
     <Point><coordinates>-95.556656,29.844182,0</coordinates></Point>
   </Placemark>
   <Placemark>
+    <name>EDGCB</name>
+    <description><![CDATA[
+      <b>Edged Data Center, Columbus, OH, US</b><br/>
+      Region: us-east-2
+    ]]></description>
+    <styleUrl>#dx-location</styleUrl>
+    <Point><coordinates>-82.81577184279577,40.10609860369153,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
     <name>EQC50</name>
     <description><![CDATA[
       <b>Equinix CH1/CH2/CH4 - Chicago, Chicago, IL, US</b><br/>
