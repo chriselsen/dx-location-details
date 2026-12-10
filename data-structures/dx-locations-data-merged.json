@@ -2139,7 +2139,7 @@
       "100G"
     ],
     "providers": [
-      "ACP - Init7",
+      "56k.Cloud - Init7",
       "Colt",
       "Fastweb",
       "IT.net",
@@ -2246,7 +2246,7 @@
       "100G"
     ],
     "providers": [
-      "ACP - Init7",
+      "56k.Cloud - Init7",
       "Arelion",
       "BT",
       "China Telecom",
@@ -2322,7 +2322,7 @@
       "100G"
     ],
     "providers": [
-      "ACP - Init7",
+      "56k.Cloud - Init7",
       "AT&T",
       "Arelion",
       "BICS",
@@ -2602,7 +2602,7 @@
       "100G"
     ],
     "providers": [
-      "ACP - Init7",
+      "56k.Cloud - Init7",
       "Arelion",
       "BICS",
       "BT",
@@ -2731,7 +2731,7 @@
       "10G"
     ],
     "providers": [
-      "ACP - Init7",
+      "56k.Cloud - Init7",
       "BT",
       "Colt",
       "EUNetworks",
@@ -2949,7 +2949,7 @@
     ],
     "macsec_capable": [],
     "providers": [
-      "ACP - Init7",
+      "56k.Cloud - Init7",
       "AT&T",
       "Arelion",
       "BT",
@@ -3109,7 +3109,7 @@
       "10G"
     ],
     "providers": [
-      "ACP - Init7",
+      "56k.Cloud - Init7",
       "Arelion",
       "Colt",
       "GTT",
@@ -3163,7 +3163,7 @@
       "100G"
     ],
     "providers": [
-      "ACP - Init7",
+      "56k.Cloud - Init7",
       "AT&T",
       "Colt",
       "EUNetworks",
@@ -3246,7 +3246,7 @@
       "100G"
     ],
     "providers": [
-      "ACP - Init7",
+      "56k.Cloud - Init7",
       "AT&T",
       "Arelion",
       "BSO Network Solutions",
@@ -3326,7 +3326,7 @@
       "100G"
     ],
     "providers": [
-      "ACP - Init7",
+      "56k.Cloud - Init7",
       "Colt",
       "EWZ Telecom",
       "Equinix",
@@ -3427,7 +3427,7 @@
       "10G"
     ],
     "providers": [
-      "ACP - Init7",
+      "56k.Cloud - Init7",
       "Colt",
       "EUNetworks",
       "Equinix",
@@ -3796,7 +3796,7 @@
     ],
     "macsec_capable": [],
     "providers": [
-      "ACP - Init7",
+      "56k.Cloud - Init7",
       "AT&T",
       "Arelion",
       "BSO Network Solutions",
@@ -4054,7 +4054,7 @@
     ],
     "providers": [
       "21st Century Technologies",
-      "ACP - Init7",
+      "56k.Cloud - Init7",
       "Arelion",
       "BICS",
       "BSO Network Solutions",
@@ -5228,7 +5228,6 @@
     "latitude": "33.755456",
     "longitude": "-84.39153",
     "port_speeds": [
-      "1G",
       "10G",
       "100G"
     ],
@@ -5508,10 +5507,12 @@
     "longitude": "-87.618342",
     "port_speeds": [
       "1G",
-      "10G"
+      "10G",
+      "100G"
     ],
     "macsec_capable": [
-      "10G"
+      "10G",
+      "100G"
     ],
     "providers": [
       "11:11 Systems",
