@@ -1,7 +1,7 @@
 {
   "description": "AWS Direct Connect colocation facility locations across all AWS partitions.",
   "source": "https://github.com/chriselsen/dx-location-details",
-  "last_updated": "2026-12-10T00:15:41Z",
+  "last_updated": "2026-12-11T00:15:52Z",
   "fields": {
     "code": "AWS Direct Connect location code (used in API calls)",
     "region": "AWS region code for managing Direct Connect resources at this location",
@@ -1247,6 +1247,7 @@
       "providers": [
         "AT&T",
         "Chorus",
+        "Feenix Communications",
         "Megaport",
         "Spark",
         "Vector",
@@ -1286,9 +1287,11 @@
         "Console Connect",
         "Devoli",
         "Equinix",
+        "Feenix Communications",
         "GCOMM",
         "Global Cloud Xchange",
         "HGC Global Communications",
+        "IPC",
         "InterCloud",
         "Kordia",
         "Lumen",
@@ -1345,6 +1348,7 @@
         "CITIC Telecom CPC",
         "Console Connect",
         "Equinix",
+        "Feenix Communications",
         "InterCloud",
         "Megaport",
         "NEXTDC",
@@ -1389,7 +1393,9 @@
         "Cinenet",
         "Console Connect",
         "Devoli",
+        "Feenix Communications",
         "Global Switch",
+        "IPC",
         "IX Australia",
         "Kordia",
         "Masergy",
@@ -1701,6 +1707,7 @@
         "AARNet",
         "AT&T",
         "Equinix",
+        "Feenix Communications",
         "NEXTDC",
         "Singtel",
         "Telstra",
@@ -1821,6 +1828,7 @@
         "100G"
       ],
       "providers": [
+        "Feenix Communications",
         "Megaport",
         "PCCW",
         "Spark",
