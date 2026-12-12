@@ -1530,6 +1530,7 @@
     ],
     "providers": [
       "AARNet",
+      "IPC",
       "NEXTDC",
       "Vocus"
     ],
