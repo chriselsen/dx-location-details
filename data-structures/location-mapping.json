@@ -2738,6 +2738,18 @@
     "org_name": "Sify Technologies Limited",
     "peeringdb_id": "2465"
   },
+  "SHB02": {
+    "city": "Santiago",
+    "coordinates": {
+      "lat": "-33.36827083732055",
+      "lon": "-70.67639396519361"
+    },
+    "country": "CL",
+    "facility_name": "Scala SSCLHB02",
+    "org_id": 12216,
+    "org_name": "Scala Data Centers",
+    "peeringdb_id": null
+  },
   "SHP54": {
     "city": "Zhongwei",
     "coordinates": {
